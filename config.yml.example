@@ -1,0 +1,17 @@
+# Configuration file for Personio Calendar Filter
+# Copy this file to your config volume as config.yml
+
+# The URL to your Personio ICS calendar feed
+personio_ics_url: "https://your-company.app.personio.com/calendar/ical-links/123456789..."
+
+# List of names to filter for in the calendar entries
+# Only events containing these names in the SUMMARY will be included
+allowed_names:
+  - "John Doe"
+  - "Jane Doe"
+
+# Port to run the server on (optional, defaults to 8080)
+port: "8080"
+
+# This will be automatically generated on first run - do not set manually
+# generated_uuid: ""
